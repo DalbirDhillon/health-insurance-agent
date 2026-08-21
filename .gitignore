@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+data/chroma_db/
+data/call_logs/*.json
+!data/call_logs/.gitkeep
+venv/
+.venv/
+*.log
+.DS_Store
+recordings/

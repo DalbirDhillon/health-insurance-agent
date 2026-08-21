@@ -1,0 +1,19 @@
+{
+  "test": "Q4 Compliance Gap",
+  "timestamp": "2026-08-21T09:42:33.323432",
+  "call_sid": "test_q4_compliance_001",
+  "transcript_summary": "Missing terms & conditions mention, missing exclusions",
+  "nudges_generated": [
+    {
+      "id": "test_q4_compliance_001_buying_2026-08-21T09:42:33.323432",
+      "signal": "buying_signal",
+      "nudge": "\u2705 BUYING SIGNAL: Customer is asking about coverage and expressing eagerness to proceed.. Move to closing/next steps.",
+      "priority": "high",
+      "confidence": 90,
+      "timestamp": "2026-08-21T09:42:33.323432",
+      "actionable": true
+    }
+  ],
+  "success": false,
+  "notes": "Bot should detect missing risk disclosure and terms mention"
+}

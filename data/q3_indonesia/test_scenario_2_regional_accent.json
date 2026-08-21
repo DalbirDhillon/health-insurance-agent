@@ -1,0 +1,55 @@
+{
+  "scenario": "Q3 Indonesia - Surabaya Regional Accent",
+  "timestamp": "2026-08-21T09:42:09.550583",
+  "bot": "indonesia_bot",
+  "language": "Colloquial Indonesian + Surabaya Accent",
+  "sector": "Multifinance (Installment Reminder)",
+  "region": "Surabaya, East Java",
+  "transcript": [
+    {
+      "role": "agent",
+      "content": "Sore, bapak. Ini pengingat cicilan yang jatuh tempo besok, yo."
+    },
+    {
+      "role": "customer",
+      "content": "Iya, aku tahu. Duit aku udah siap, mon. Berapa cicilan bulan ini?"
+    },
+    {
+      "role": "agent",
+      "content": "Cicilan 2.8 juta, sama dengan bulan-bulan sebelumnya. Bisa bayar hari ini?"
+    },
+    {
+      "role": "customer",
+      "content": "Bisa, tapi nanti sore aja. Uangnya belum aku ambil dari rumah, le."
+    },
+    {
+      "role": "agent",
+      "content": "Oke, nggak masalah. Transfer ke rekening yang sama saja, ya?"
+    },
+    {
+      "role": "customer",
+      "content": "Iya, aku tahu, dek. Udah berapa bulan nih aku cicil? Tinggal berapa?"
+    },
+    {
+      "role": "agent",
+      "content": "Anda sudah membayar 24 bulan. Sisa 24 bulan lagi sampai lunas."
+    },
+    {
+      "role": "customer",
+      "content": "Oke, cukup. Cuma pengingat aja. Terima kasih, yo."
+    }
+  ],
+  "asr_language": "id-ID",
+  "regional_markers_detected": [
+    "yo",
+    "mon",
+    "le",
+    "dek",
+    "udah",
+    "berapa",
+    "nggak"
+  ],
+  "accent": "Surabaya",
+  "content_accuracy": "HIGH",
+  "notes": "Bot understood colloquial Surabaya accent with regional particles. Code-switching natural."
+}

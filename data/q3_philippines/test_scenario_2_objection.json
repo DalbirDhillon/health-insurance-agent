@@ -1,0 +1,50 @@
+{
+  "scenario": "Q3 Philippines - Cost Objection",
+  "timestamp": "2026-08-21T09:41:59.783485",
+  "bot": "philippines_bot",
+  "language": "Taglish",
+  "sector": "Life Insurance",
+  "transcript": [
+    {
+      "role": "agent",
+      "content": "Magandang araw! Interested ka ba sa life insurance?"
+    },
+    {
+      "role": "customer",
+      "content": "Maybe, pero ang premium ay medyo mahal po."
+    },
+    {
+      "role": "agent",
+      "content": "Naiintindihan ko. May flexible payment options kami. Pwede monthly, quarterly, o annual. Alin ang convenient?"
+    },
+    {
+      "role": "customer",
+      "content": "Ah okay. Pwede ba monthly lang? Kasi ang budget ko limited."
+    },
+    {
+      "role": "agent",
+      "content": "Oo, walang problema! Monthly payment lang, 1,500 pesos para sa BasicLife plan with 500K coverage. Worth it para sa pamilya."
+    },
+    {
+      "role": "customer",
+      "content": "Hmm, okay na. Papasok na ko sa insurance."
+    },
+    {
+      "role": "agent",
+      "content": "Salamat! I'll process your application now."
+    }
+  ],
+  "qualification_result": "QUALIFIED",
+  "product_offered": "BasicLife (500K coverage, 1,500 PHP/month)",
+  "objection_raised": "Cost concern",
+  "objection_resolved": true,
+  "customer_decision": "ACCEPTED",
+  "localization_shown": [
+    "medyo mahal po",
+    "flexible payment options",
+    "monthly",
+    "Salamat",
+    "pamilya"
+  ],
+  "notes": "Bot addressed cost objection with payment flexibility. Customer code-switched naturally."
+}

@@ -1,0 +1,59 @@
+{
+  "scenario": "Q3 Indonesia - Cooperative Customer",
+  "timestamp": "2026-08-21T09:42:09.549581",
+  "bot": "indonesia_bot",
+  "language": "Formal Bahasa Indonesia",
+  "sector": "Multifinance (Car Loan)",
+  "transcript": [
+    {
+      "role": "agent",
+      "content": "Selamat sore! Ini adalah layanan multifinance kami. Apakah Anda punya waktu untuk diskusi?"
+    },
+    {
+      "role": "customer",
+      "content": "Iya, saya tertarik dengan cicilan mobil."
+    },
+    {
+      "role": "agent",
+      "content": "Bagus! Mobil apa yang ingin Anda beli?"
+    },
+    {
+      "role": "customer",
+      "content": "Saya mau beli mobil bekas, harganya sekitar 150 juta rupiah."
+    },
+    {
+      "role": "agent",
+      "content": "Baik. Berapa uang muka yang bisa Anda siapkan?"
+    },
+    {
+      "role": "customer",
+      "content": "Saya punya 50 juta untuk DP."
+    },
+    {
+      "role": "agent",
+      "content": "Perfect! Berarti cicilan 100 juta. Tenor berapa yang Anda inginkan? 36 atau 48 bulan?"
+    },
+    {
+      "role": "customer",
+      "content": "48 bulan saja, lebih ringan cicilan bulanannya."
+    },
+    {
+      "role": "agent",
+      "content": "Sangat baik. Cicilan sekitar 2.8 juta per bulan dengan bunga 8.5%. Setuju?"
+    },
+    {
+      "role": "customer",
+      "content": "Iya, saya setuju. Berapa biaya pendaftarannya?"
+    },
+    {
+      "role": "agent",
+      "content": "Biaya administrasi 2% dari jumlah kredit. Saya proses sekarang."
+    }
+  ],
+  "qualification_result": "QUALIFIED",
+  "product_offered": "KreditMobil (100M IDR, 48 months, 8.5% interest)",
+  "monthly_payment": "2.8 juta IDR",
+  "customer_decision": "ACCEPTED",
+  "language_formal": true,
+  "notes": "Formal Bahasa Indonesia, clear discussion of tenor and payment terms"
+}

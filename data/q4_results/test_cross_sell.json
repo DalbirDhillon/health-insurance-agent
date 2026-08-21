@@ -1,0 +1,46 @@
+{
+  "test": "Q4 Missed Cross-Sell",
+  "timestamp": "2026-08-21T09:42:30.633396",
+  "call_sid": "test_q4_cross_sell_001",
+  "transcript_summary": "Customer mentioned having 2 cars",
+  "nudges_generated": [
+    {
+      "id": "test_q4_cross_sell_001_crosssell_2026-08-21T09:42:30.633396",
+      "signal": "missed_cross_sell",
+      "nudge": "\ud83d\udca1 Customer mentioned 'Customer mentioned having two cars, which suggests a potential for multi-vehicle insurance.'. Suggest relevant add-on product.",
+      "priority": "high",
+      "confidence": 85,
+      "timestamp": "2026-08-21T09:42:30.633396",
+      "actionable": true
+    },
+    {
+      "id": "test_q4_cross_sell_001_compliance_2026-08-21T09:42:30.633396",
+      "signal": "compliance_gap",
+      "nudge": "\u26a0\ufe0f COMPLIANCE: No specific compliance gaps identified in the transcript.. Mention before proceeding.",
+      "priority": "critical",
+      "confidence": 90,
+      "timestamp": "2026-08-21T09:42:30.633396",
+      "actionable": true
+    },
+    {
+      "id": "test_q4_cross_sell_001_payment_2026-08-21T09:42:30.633396",
+      "signal": "payment_difficulty",
+      "nudge": "\ud83d\udcb0 Customer mentioned: 'No mention of payment difficulty or affordability concerns.'. Offer flexible payment plan or callback.",
+      "priority": "high",
+      "confidence": 90,
+      "timestamp": "2026-08-21T09:42:30.633396",
+      "actionable": true
+    },
+    {
+      "id": "test_q4_cross_sell_001_buying_2026-08-21T09:42:30.633396",
+      "signal": "buying_signal",
+      "nudge": "\u2705 BUYING SIGNAL: Customer expressed interest in auto insurance after confirming they have two cars.. Move to closing/next steps.",
+      "priority": "high",
+      "confidence": 80,
+      "timestamp": "2026-08-21T09:42:30.633396",
+      "actionable": true
+    }
+  ],
+  "success": true,
+  "notes": "Bot should detect 'second car' and suggest multi-vehicle offer"
+}

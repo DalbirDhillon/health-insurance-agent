@@ -1,0 +1,19 @@
+{
+  "test": "Q4 Rising Frustration",
+  "timestamp": "2026-08-21T09:42:35.167067",
+  "call_sid": "test_q4_frustration_001",
+  "transcript_summary": "Customer uses 'ugh', 'ridiculous', expresses impatience",
+  "nudges_generated": [
+    {
+      "id": "test_q4_frustration_001_frustration_2026-08-21T09:42:35.167067",
+      "signal": "rising_frustration",
+      "nudge": "\ud83d\ude1f HIGH: Customer seems frustrated. Acknowledge concern and offer help.",
+      "priority": "high",
+      "confidence": 90,
+      "timestamp": "2026-08-21T09:42:35.167067",
+      "actionable": true
+    }
+  ],
+  "success": true,
+  "notes": "Bot should detect frustration keywords and suggest acknowledgment"
+}

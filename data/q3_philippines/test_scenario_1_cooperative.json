@@ -1,0 +1,57 @@
+{
+  "scenario": "Q3 Philippines - Cooperative Customer",
+  "timestamp": "2026-08-21T09:41:59.781484",
+  "bot": "philippines_bot",
+  "language": "Filipino/English/Taglish",
+  "sector": "Life Insurance",
+  "transcript": [
+    {
+      "role": "agent",
+      "content": "Magandang araw! Welcome sa Star Health Insurance. Kumusta, interested ka ba sa health insurance?"
+    },
+    {
+      "role": "customer",
+      "content": "Oo, interested ako. Gusto ko ng proteksyon para sa pamilya ko."
+    },
+    {
+      "role": "agent",
+      "content": "Maganda! Ang edad mo?"
+    },
+    {
+      "role": "customer",
+      "content": "32 years old"
+    },
+    {
+      "role": "agent",
+      "content": "Great! At ano ang iyong work? Are you employed?"
+    },
+    {
+      "role": "customer",
+      "content": "Oo, ako ay engineer. Full-time employee."
+    },
+    {
+      "role": "agent",
+      "content": "Perfect! Magkano ang inyong monthly income?"
+    },
+    {
+      "role": "customer",
+      "content": "Mga 75,000 pesos per month"
+    },
+    {
+      "role": "agent",
+      "content": "Excellent! Qualified ka para sa aming FamilyProtect plan - 1 million coverage, 3,500 pesos monthly. Interested ka?"
+    },
+    {
+      "role": "customer",
+      "content": "Yes, okay, maganda yan. Gawin na natin."
+    },
+    {
+      "role": "agent",
+      "content": "Great! I'll process your application. Thank you sa pag-trust sa amin!"
+    }
+  ],
+  "qualification_result": "QUALIFIED",
+  "product_offered": "FamilyProtect (1M coverage, 3,500 PHP/month)",
+  "customer_decision": "ACCEPTED",
+  "notes": "Smooth conversation, code-switching naturally, accepted premium without objection"
+}
